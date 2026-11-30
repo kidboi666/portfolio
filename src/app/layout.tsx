@@ -10,24 +10,28 @@ const lexend = Lexend({
 });
 
 export const metadata: Metadata = {
-  title: "이진욱 | Frontend Developer",
-  description: "React, Flutter, Dart, TypeScript, Next.js 개발자 포트폴리오",
+  title: "이진욱 | React Native Developer",
+  description:
+    "보면 바로 만들고, 만들면 바로 배포하는 React Native 개발자 이진욱의 포트폴리오",
   keywords: [
+    "React Native 개발자",
+    "앱 개발자",
     "프론트엔드",
-    "개발자",
     "포트폴리오",
     "React",
-    "Flutter",
-    "Dart",
+    "React Native",
+    "Expo",
+    "Kotlin",
+    "Swift",
     "TypeScript",
     "Next.js",
   ],
 
   openGraph: {
-    title: "이진욱 - Frontend Developer",
-    description: "열정적인 프론트엔드 개발자",
+    title: "이진욱 - React Native Developer",
+    description: "보면 바로 만들고, 만들면 바로 배포하는 개발자",
     url: "https://portfolio-leejinwook.vercel.app",
-    images: ["/images/portfolio/moodlog_cover.png"],
+    images: ["/images/portfolio/parae_cover.png"],
   },
 };
 
@@ -37,11 +41,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="ko" suppressHydrationWarning>
       <body className={cn("antialiased", lexend.className)}>
         <ThemeProvider attribute="class">
           <main className="mx-auto max-w-full items-center justify-center lg:w-3xl">
-            <Header className="sticky top-2 z-50 m-2" />
+            <Header className="sticky top-2 z-50 m-2 print:hidden" />
             {children}
           </main>
         </ThemeProvider>
